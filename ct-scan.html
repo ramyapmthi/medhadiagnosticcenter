@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>32 MS Ultra CT Scan | Medha Diagnostic Center</title>
+    <meta name="description" content="32 MS Ultra CT Scan" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header scrolled" id="header">
+      <div class="container header-container">
+        <div class="logo">
+          <a
+            href="index.html"
+            style="
+              display: flex;
+              align-items: center;
+              gap: 12px;
+              text-decoration: none;
+            "
+          >
+            <i class="fa-solid fa-microscope logo-icon"></i>
+            <div class="logo-text">
+              <h2>Medha</h2>
+              <span>Diagnostic Center</span>
+            </div>
+          </a>
+        </div>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="radiology.html">Radiology</a>
+          <a href="pathology.html">Pathology</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <div class="contact-info-header">
+            <span class="hours"
+              ><i class="fa-regular fa-clock"></i> 24/7 Open</span
+            >
+          </div>
+          <a href="tel:08612328787" class="btn btn-outline"
+            ><i class="fa-solid fa-phone"></i> 0861 232 8787</a
+          >
+        </div>
+        <button class="mobile-menu-btn" id="mobile-menu-btn">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+      <div class="mobile-menu" id="mobile-menu">
+        <a href="index.html" class="mobile-link">Home</a>
+        <a href="about.html" class="mobile-link">About Us</a>
+        <a href="radiology.html" class="mobile-link">Radiology Services</a>
+        <a href="pathology.html" class="mobile-link">Pathology Lab</a>
+        <a href="reviews.html" class="mobile-link">Reviews</a>
+        <a href="contact.html" class="mobile-link">Contact</a>
+      </div>
+    </header>
+
+    <div class="mobile-sticky-cta">
+      <a href="tel:08612328787" class="cta-item call"
+        ><i class="fa-solid fa-phone"></i> Call</a
+      >
+      <a href="https://wa.me/9108612328787" class="cta-item whatsapp"
+        ><i class="fa-brands fa-whatsapp"></i> WhatsApp</a
+      >
+      <a href="index.html#appointment" class="cta-item book"
+        ><i class="fa-regular fa-calendar-check"></i> Book</a
+      >
+    </div>
+
+    <section class="page-hero">
+      <div class="container relative z-10">
+        <h1>32 MS Ultra CT Scan</h1>
+        <p>Advanced CT imaging for fast and accurate diagnosis.</p>
+      </div>
+    </section>
+    <section class="content-section bg-light section-padding">
+      <div class="container">
+        <div class="service-detail-grid">
+          <div class="reveal-left">
+            <h2 class="section-title">Service Explanation</h2>
+            <p>
+              Our 32 MS Ultra CT Scanner provides incredibly fast and accurate
+              cross-sectional images of the body. This advanced diagnostic tool
+              enables clear views of internal organs, blood vessels, and bones,
+              crucial for discovering hidden conditions or internal trauma in
+              urgent and non-urgent care alike.
+            </p>
+
+            <h3 style="margin-top: 24px; margin-bottom: 12px">
+              Conditions Diagnosed
+            </h3>
+            <ul class="content-list">
+              <li>
+                <i class="fa-solid fa-check-circle"></i> Bone fractures and
+                complex bone tumors
+              </li>
+              <li>
+                <i class="fa-solid fa-check-circle"></i> Internal bleeding and
+                trauma
+              </li>
+              <li>
+                <i class="fa-solid fa-check-circle"></i> Chest and lung
+                anomalies (infections, embolisms)
+              </li>
+              <li>
+                <i class="fa-solid fa-check-circle"></i> Heart disease and
+                vascular disorders
+              </li>
+            </ul>
+
+            <h3 style="margin-top: 24px; margin-bottom: 12px">Benefits</h3>
+            <ul class="content-list">
+              <li>
+                <i class="fa-solid fa-check-circle"></i> Unmatched scanning
+                speed for patient comfort
+              </li>
+              <li>
+                <i class="fa-solid fa-check-circle"></i> Clear output for swift
+                medical decisions with exact localization
+              </li>
+              <li>
+                <i class="fa-solid fa-check-circle"></i> Cost-effective and
+                extremely reliable
+              </li>
+            </ul>
+
+            <h3 style="margin-top: 24px; margin-bottom: 12px">
+              Preparation Instructions
+            </h3>
+            <p>
+              Wear comfortable, loose-fitting clothing. You may be asked to
+              remove jewelry. Fasting for a few hours may be necessary if a
+              contrast dye is required; our team will provide instruction upon
+              booking.
+            </p>
+          </div>
+
+          <div class="booking-form-card reveal-right">
+            <h2 class="form-title">Book Appointment</h2>
+            <form
+              action="#"
+              method="POST"
+              class="appointment-form"
+              id="bookingForm"
+            >
+              <div class="form-group">
+                <input
+                  type="text"
+                  id="fullName"
+                  placeholder="Full Name"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <input
+                  type="tel"
+                  id="phoneNumber"
+                  placeholder="Phone Number"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <select id="testType" required>
+                  <option value="" disabled selected>Select Service</option>
+                  <option value="1.5 Tesla MRI">1.5 Tesla MRI</option>
+                  <option value="32 MS Ultra CT" selected>
+                    32 MS Ultra CT
+                  </option>
+                  <option value="Ultrasound">
+                    Ultrasound / Colour Doppler
+                  </option>
+                  <option value="Mammography">Mammography</option>
+                  <option value="Digital X-Ray">Digital X-Ray</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <input type="date" id="preferredDate" required />
+              </div>
+              <div class="form-group">
+                <textarea
+                  id="message"
+                  rows="3"
+                  placeholder="Message"
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">
+                Book Appointment
+              </button>
+              <div class="form-divider"><span>OR</span></div>
+              <div style="display: flex; gap: 16px">
+                <a
+                  href="tel:08612328787"
+                  class="btn btn-outline btn-block"
+                  style="text-align: center"
+                >
+                  <i class="fa-solid fa-phone"></i> Call Now
+                </a>
+                <a
+                  href="https://wa.me/9108612328787"
+                  class="btn btn-whatsapp btn-block"
+                  style="text-align: center"
+                >
+                  <i class="fa-brands fa-whatsapp"></i> WhatsApp Booking
+                </a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <div class="logo-text-light">
+              <h2>Medha</h2>
+              <span>Diagnostic Center</span>
+            </div>
+          </div>
+          <p>Accurate Diagnosis. Trusted Care.</p>
+        </div>
+        <div class="footer-contact">
+          <h3>Contact Info</h3>
+          <ul>
+            <li>
+              <i class="fa-solid fa-location-dot"></i> HMR Heights, Near
+              Venkataramana Hotel, Pogathota, Nellore, Andhra Pradesh 524001
+            </li>
+            <li><i class="fa-solid fa-phone"></i> 0861 232 8787</li>
+            <li><i class="fa-solid fa-clock"></i> Open 24 Hours</li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

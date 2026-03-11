@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reviews | Medha Diagnostic Center</title>
+    <meta name="description" content="Patient Experiences" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header scrolled" id="header">
+      <div class="container header-container">
+        <div class="logo">
+          <a
+            href="index.html"
+            style="
+              display: flex;
+              align-items: center;
+              gap: 12px;
+              text-decoration: none;
+            "
+          >
+            <i class="fa-solid fa-microscope logo-icon"></i>
+            <div class="logo-text">
+              <h2>Medha</h2>
+              <span>Diagnostic Center</span>
+            </div>
+          </a>
+        </div>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="radiology.html">Radiology</a>
+          <a href="pathology.html">Pathology</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <div class="contact-info-header">
+            <span class="hours"
+              ><i class="fa-regular fa-clock"></i> 24/7 Open</span
+            >
+          </div>
+          <a href="tel:08612328787" class="btn btn-outline"
+            ><i class="fa-solid fa-phone"></i> 0861 232 8787</a
+          >
+        </div>
+        <button class="mobile-menu-btn" id="mobile-menu-btn">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+      <div class="mobile-menu" id="mobile-menu">
+        <a href="index.html" class="mobile-link">Home</a>
+        <a href="about.html" class="mobile-link">About Us</a>
+        <a href="radiology.html" class="mobile-link">Radiology Services</a>
+        <a href="pathology.html" class="mobile-link">Pathology Lab</a>
+        <a href="reviews.html" class="mobile-link">Reviews</a>
+        <a href="contact.html" class="mobile-link">Contact</a>
+      </div>
+    </header>
+
+    <div class="mobile-sticky-cta">
+      <a href="tel:08612328787" class="cta-item call"
+        ><i class="fa-solid fa-phone"></i> Call</a
+      >
+      <a href="https://wa.me/9108612328787" class="cta-item whatsapp"
+        ><i class="fa-brands fa-whatsapp"></i> WhatsApp</a
+      >
+      <a href="index.html#appointment" class="cta-item book"
+        ><i class="fa-regular fa-calendar-check"></i> Book</a
+      >
+    </div>
+
+    <section class="page-hero">
+      <div class="container relative z-10">
+        <h1>Patient Experiences</h1>
+        <p>
+          Read what our patients have to say about their experience with Medha
+          Diagnostic Center.
+        </p>
+      </div>
+    </section>
+
+    <section class="reviews section-padding bg-light" id="reviews">
+      <div class="container">
+        <div class="reviews-wrapper">
+          <div class="reviews-header reveal-left">
+            <div class="overall-rating" style="margin-bottom: 30px">
+              <div
+                class="rating-number"
+                style="font-size: 4rem; font-weight: 700; color: var(--primary)"
+              >
+                4.3
+              </div>
+              <div
+                class="rating-stars"
+                style="font-size: 1.5rem; color: #f59e0b; margin: 10px 0"
+              >
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star-half-stroke"></i>
+              </div>
+              <p style="font-weight: 600; font-size: 1.1rem">
+                ★ Rating from 300+ patients
+              </p>
+            </div>
+            <a href="index.html#appointment" class="btn btn-primary"
+              >Book an Appointment</a
+            >
+          </div>
+
+          <div
+            class="reviews-slider reveal-right"
+            style="display: flex; flex-direction: column; gap: 24px"
+          >
+            <div class="review-card">
+              <div class="review-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="review-text">
+                "Friendly staff who understand patient concerns and respond
+                quickly."
+              </p>
+              <div class="reviewer-name">- Patient</div>
+            </div>
+            <div class="review-card">
+              <div class="review-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star-half-stroke"></i>
+              </div>
+              <p class="review-text">
+                "Good service and professional technicians."
+              </p>
+              <div class="reviewer-name">- Patient</div>
+            </div>
+            <div class="review-card">
+              <div class="review-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+                ><i class="fa-solid fa-star"></i>
+              </div>
+              <p class="review-text">
+                "I recommend this diagnostic center for reliable diagnostic
+                services."
+              </p>
+              <div class="reviewer-name">- Patient</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <div class="logo-text-light">
+              <h2>Medha</h2>
+              <span>Diagnostic Center</span>
+            </div>
+          </div>
+          <p>Accurate Diagnosis. Trusted Care.</p>
+        </div>
+        <div class="footer-contact">
+          <h3>Contact Info</h3>
+          <ul>
+            <li>
+              <i class="fa-solid fa-location-dot"></i> HMR Heights, Near
+              Venkataramana Hotel, Pogathota, Nellore, Andhra Pradesh 524001
+            </li>
+            <li><i class="fa-solid fa-phone"></i> 0861 232 8787</li>
+            <li><i class="fa-solid fa-clock"></i> Open 24 Hours</li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

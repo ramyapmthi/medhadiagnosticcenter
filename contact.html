@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us | Medha Diagnostic Center</title>
+    <meta name="description" content="Visit Medha Diagnostic Center" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header scrolled" id="header">
+      <div class="container header-container">
+        <div class="logo">
+          <a
+            href="index.html"
+            style="
+              display: flex;
+              align-items: center;
+              gap: 12px;
+              text-decoration: none;
+            "
+          >
+            <i class="fa-solid fa-microscope logo-icon"></i>
+            <div class="logo-text">
+              <h2>Medha</h2>
+              <span>Diagnostic Center</span>
+            </div>
+          </a>
+        </div>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="radiology.html">Radiology</a>
+          <a href="pathology.html">Pathology</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <div class="contact-info-header">
+            <span class="hours"
+              ><i class="fa-regular fa-clock"></i> 24/7 Open</span
+            >
+          </div>
+          <a href="tel:08612328787" class="btn btn-outline"
+            ><i class="fa-solid fa-phone"></i> 0861 232 8787</a
+          >
+        </div>
+        <button class="mobile-menu-btn" id="mobile-menu-btn">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+      <div class="mobile-menu" id="mobile-menu">
+        <a href="index.html" class="mobile-link">Home</a>
+        <a href="about.html" class="mobile-link">About Us</a>
+        <a href="radiology.html" class="mobile-link">Radiology Services</a>
+        <a href="pathology.html" class="mobile-link">Pathology Lab</a>
+        <a href="reviews.html" class="mobile-link">Reviews</a>
+        <a href="contact.html" class="mobile-link">Contact</a>
+      </div>
+    </header>
+
+    <div class="mobile-sticky-cta">
+      <a href="tel:08612328787" class="cta-item call"
+        ><i class="fa-solid fa-phone"></i> Call</a
+      >
+      <a href="https://wa.me/9108612328787" class="cta-item whatsapp"
+        ><i class="fa-brands fa-whatsapp"></i> WhatsApp</a
+      >
+      <a href="index.html#appointment" class="cta-item book"
+        ><i class="fa-regular fa-calendar-check"></i> Book</a
+      >
+    </div>
+
+    <section class="page-hero">
+      <div class="container relative z-10">
+        <h1>Visit Medha Diagnostic Center</h1>
+        <p>
+          Our facility is open 24 hours a day to cater to all your diagnostic
+          and scan needs. Reach out to us below.
+        </p>
+      </div>
+    </section>
+
+    <section class="booking-location bg-light section-padding" id="location">
+      <div class="container">
+        <div class="booking-grid">
+          <div class="location-card reveal-left">
+            <h2 class="form-title">Address</h2>
+            <p class="location-address">
+              HMR Heights<br />
+              Near Venkataramana Hotel<br />
+              Pogathota, Nellore<br />
+              Andhra Pradesh 524001
+            </p>
+
+            <h2 class="form-title" style="margin-top: 24px">Phone</h2>
+            <p class="location-address">0861 232 8787</p>
+
+            <h2 class="form-title" style="margin-top: 24px">Working Hours</h2>
+            <p class="location-address">Open 24 Hours</p>
+
+            <div
+              class="map-container"
+              style="
+                height: 300px;
+                border-radius: var(--radius);
+                overflow: hidden;
+                margin-top: 24px;
+              "
+            >
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15446.401831776999!2d79.980644!3d14.443505!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a4c8cb4e112dcfb%3A0xe5a22c5e533c3a91!2sMedha%20Diagnostic%20Center!5e0!3m2!1sen!2sin!4v1680000000000!5m2!1sen!2sin"
+                width="100%"
+                height="100%"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="booking-form-card reveal-right">
+            <h2 class="form-title">Contact Form</h2>
+            <form
+              action="#"
+              method="POST"
+              class="appointment-form"
+              id="bookingForm"
+            >
+              <div class="form-group">
+                <input type="text" id="fullName" placeholder="Name" required />
+              </div>
+              <div class="form-group">
+                <input
+                  type="tel"
+                  id="phoneNumber"
+                  placeholder="Phone"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <select id="testType" required>
+                  <option value="" disabled selected>Service Required</option>
+                  <option value="MRI Scan">MRI Scan</option>
+                  <option value="CT Scan">CT Scan</option>
+                  <option value="Ultrasound">Ultrasound</option>
+                  <option value="Mammography">Mammography</option>
+                  <option value="Digital X-Ray">Digital X-Ray</option>
+                  <option value="Pathology Lab">Pathology</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <input
+                  type="text"
+                  id="preferredTime"
+                  placeholder="Preferred Time"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <textarea
+                  id="message"
+                  rows="3"
+                  placeholder="Message"
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">
+                Book Appointment
+              </button>
+
+              <div class="form-divider"><span>OR</span></div>
+
+              <div style="display: flex; gap: 16px">
+                <a
+                  href="tel:08612328787"
+                  class="btn btn-outline btn-block"
+                  style="text-align: center"
+                >
+                  <i class="fa-solid fa-phone"></i> Call Now
+                </a>
+                <a
+                  href="https://wa.me/9108612328787"
+                  class="btn btn-whatsapp btn-block"
+                  style="text-align: center"
+                >
+                  <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                </a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <div class="logo-text-light">
+              <h2>Medha</h2>
+              <span>Diagnostic Center</span>
+            </div>
+          </div>
+          <p>Accurate Diagnosis. Trusted Care.</p>
+        </div>
+        <div class="footer-contact">
+          <h3>Contact Info</h3>
+          <ul>
+            <li>
+              <i class="fa-solid fa-location-dot"></i> HMR Heights, Near
+              Venkataramana Hotel, Pogathota, Nellore, Andhra Pradesh 524001
+            </li>
+            <li><i class="fa-solid fa-phone"></i> 0861 232 8787</li>
+            <li><i class="fa-solid fa-clock"></i> Open 24 Hours</li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
